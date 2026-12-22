@@ -35,7 +35,14 @@ for mod, pip in (("numpy", "numpy"), ("PIL", "pillow"), ("skia", "skia-python"))
         mods[mod] = importlib.import_module(mod)
         line("ok", f"{pip} {getattr(mods[mod], '__version__', '')}")
     except Exception as e:
-        need(False, pip, f"pip install {pip}   ({type(e).__name__})")
+        # skia-python >=138 needs libEGL on Linux even for CPU rendering;
+        # a pip reinstall cannot fix a missing system library, so say so.
+        if mod == "skia" and "libEGL" in str(e):
+            need(False, pip, "system library libEGL.so.1 missing: "
+                 "apt-get install libegl1 libgl1 libfontconfig1   "
+                 f"({type(e).__name__}: {e})")
+        else:
+            need(False, pip, f"pip install {pip}   ({type(e).__name__})")
 try:
     import scipy  # noqa: F401
     line("ok", "scipy (optional: faster sound-effects render)")

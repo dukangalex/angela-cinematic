@@ -1,6 +1,6 @@
-# Lemo-Opuscar × 烛龙 逐项对照
+# Lemo-Opuscar × 幕墙映画 逐项对照
 
-日期：2026-11-26。对象：lemomo-ai/lemo-opuscar（下称对方）与本仓 angela-cinematic（烛龙，下称咱们）。
+日期：2026-11-26。对象：lemomo-ai/lemo-opuscar（下称对方）与本仓 angela-cinematic（幕墙映画，下称咱们）。
 
 来源与许可证口径（先说清，后面才站得住）：
 
