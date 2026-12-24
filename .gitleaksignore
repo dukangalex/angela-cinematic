@@ -1,0 +1,6 @@
+# Known test-fixture / upstream-example fingerprints from full-history
+# gitleaks scan (2026-12-24). Registered per fingerprint; rules unchanged.
+f3da8522e360836ccb5395d6eb4361d053b102ab:examples/wright-en/photos.json:uuid-credential:21
+f3da8522e360836ccb5395d6eb4361d053b102ab:examples/wright-en/photos.json:uuid-credential:23
+f3da8522e360836ccb5395d6eb4361d053b102ab:examples/wright-zh/photos.json:uuid-credential:21
+f3da8522e360836ccb5395d6eb4361d053b102ab:examples/wright-zh/photos.json:uuid-credential:23
